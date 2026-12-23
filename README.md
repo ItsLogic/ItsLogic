@@ -23,7 +23,7 @@ This is an early stages decompilation project for the game Drakengard 3. Project
 
 ### [Seiayomi](https://github.com/Seiayomi)
 
-This is a project encompassing three parts: a main reader app which is a fork of [Tachiyomi SY](https://github.com/jobobby04/TachiyomiSY) with some changes, an extension repo with some modified extensions and an MTL backend based on [Koharu](https://github.com/mayocream/koharu) to allow for both live and pre translation of manga.
+This is a project encompassing three parts: a main reader app which is a fork of [Tachiyomi SY](https://github.com/jobobby04/TachiyomiSY) with some changes, an extension repo with some modified extensions and a custom MTL server to allow for both live and pre translation of manga.
 
 ### [Xbox Achievement Unlocker](https://github.com/ItsLogic/Xbox-Achievement-Unlocker)
 
